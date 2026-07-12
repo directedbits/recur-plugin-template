@@ -1,0 +1,17 @@
+name: template
+namespace: core.template
+version: "0.1.0"
+description: "Replace with a one-line description of your plugin"
+
+triggers:
+  - name: Example
+    description: "Replace with your trigger's description"
+    options:
+      - name: example_option
+        type: string
+        default: ""
+        description: "Replace with your trigger's options"
+    context:
+      - name: ExampleVar
+        type: string
+        description: "Replace with the context variables your trigger emits"
