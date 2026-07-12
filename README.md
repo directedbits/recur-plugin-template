@@ -31,13 +31,13 @@ git push --tags
 
 The `Release` workflow builds the plugin for every platform and publishes a
 GitHub Release. Each asset is a single-plugin archive
-(`<name>-<tag>-<os>-<arch>.tar.gz`) laid out so `recur plugin install <url>` can
+(`<name>-<tag>-<os>-<arch>.tar.gz`) laid out so `recur install <url>` can
 consume it directly.
 
 ## Install
 
 ```sh
-recur plugin install https://github.com/directedbits/recur-<name>/releases/download/v0.1.0/<name>-v0.1.0-linux-amd64.tar.gz
+recur install https://github.com/directedbits/recur-<name>/releases/download/v0.1.0/<name>-v0.1.0-linux-amd64.tar.gz
 ```
 
 The host must be in recur's `allowed_hosts` (`recur config set allowed_hosts github.com`).
